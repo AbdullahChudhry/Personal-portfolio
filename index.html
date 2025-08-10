@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=menu" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./Assets/css/style.css">
+    <!-- AOS CSS -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<link rel="icon" type="image/png" sizes="16x16" href="./Assets/favicon-16x16.png">
+    <title>Abdullah's Portfolio</title>
+</head>
+
+<body>
+    <!-- header section code -->
+    <header class="header">
+        <a href="#home">
+            <img class="logo" src="./Assets/media/225230719.png" alt="Abdullah Logo" />
+        </a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">
+            <span class="material-symbols-outlined">menu</span>
+        </label>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#testimonial">Testimonial</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+    <!-- home section code -->
+
+    <section class="home" id="home">
+        <div class="home-img" data-aos="zoom-in" data-aos-delay="50">
+            <img src="./Assets/media/IMG_4478-removebg-preview.png" alt="home section img">
+        </div>
+
+        <div class="home-content" data-aos="fade-left" data-aos-delay="50">
+            <h3>Hello, Myself</h3>
+            <h1>Abdullah Bin Masood</h1>
+            <h3>And I'm a <span id="typing-text"></span></h3>
+            <p>
+                I'm a passionate web developer who enjoys turning ideas into reality through clean and interactive
+                websites. With a strong foundation in HTML, CSS, and JavaScript, I love crafting responsive designs that
+                not only look good but also provide a great user experience. I'm always learning new technologies to
+                improve and expand my skill set.
+            </p>
+
+            <div class="social-media">
+                <a href="https://www.facebook.com/abd2741257/" target="_blank"><i class="fa-brands fa-square-facebook"></i></a>
+                <a href="https://github.com/AbdullahChudhry" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="#" target="_blank"><i class="fa-brands fa-square-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/abdullah-chaudhary-429bb4295/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+
+            <a href="#" class="btn">Hire me</a>
+
+        </div>
+
+    </section>
+
+    <!-- about section code -->
+
+    <section class="about" id="about">
+        <div class="about-content" data-aos="fade-left" data-aos-delay="50">
+            <h2 class="heading" data-aos="fade-up" data-aos-delay="50">
+                About <span>Me</span>
+            </h2>
+
+            <h3>I'm a <span>Frontend Developer</span></h3>
+            <p>
+                I'm Abdullah, a creative and detail-oriented web developer focused on building responsive and
+                user-friendly websites. With a strong grip on HTML, CSS, and JavaScript, I love transforming ideas into
+                clean code and functional designs.
+            </p>
+
+            <p>
+                I'm currently working on enhancing my skills in React and Node.js, and I enjoy collaborating on web
+                projects that challenge my creativity and logic.
+            </p>
+            <p>
+                I am currently pursuing a Bachelor of Science in Computer Science (BSCS), enrolled in the 6th semester
+                at The Islamia University of Bahawalpur.
+            </p>
+
+            <div class="skills-section">
+                <!-- Web Skills -->
+                <div class="skills-group">
+                    <strong>Web Development Skills:</strong>
+                    <span class="skill-badge">HTML</span>
+                    <span class="skill-badge">CSS</span>
+                    <span class="skill-badge">JavaScript</span>
+                    <span class="skill-badge">React</span>
+                    <span class="skill-badge">GitHub</span>
+                </div>
+
+                <!-- Programming Skills -->
+                <div class="skills-group">
+                    <strong>Programming Languages & Concepts:</strong>
+                    <span class="skill-badge">C</span>
+                    <span class="skill-badge">C++</span>
+                    <span class="skill-badge">Java</span>
+                    <span class="skill-badge">Python</span>
+                    <span class="skill-badge">OOP</span>
+                </div>
+            </div>
+
+            <a href="./Assets/media/Abdullah_cv.pdf" class="btn" download>Download CV</a>
+        </div>
+
+        <div class="about-img" data-aos="fade-right" data-aos-delay="50">
+            <img src="./Assets/media/WMVT3458-removebg-preview.png" alt="about-img" />
+        </div>
+
+    </section>
+
+    <!-- service section code -->
+
+    <section class="services" id="services">
+        <h2 class="heading">My <span>Services</span></h2>
+
+        <div class="services-container">
+            <div class="service-box" data-aos="flip-left" data-aos-delay="50">
+                <i class="fa-solid fa-display"></i>
+                <h3>Responsive Web Design</h3>
+                <p>I design mobile-first websites that look great on all devices using clean layouts and responsive CSS.
+                </p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+
+            <div class="service-box" data-aos="flip-left" data-aos-delay="50">
+                <i class="fa-solid fa-code"></i>
+                <h3>Frontend Development</h3>
+                <p>I use HTML, CSS, JS, and React to build fast, user-friendly web interfaces.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+
+            <div class="service-box" data-aos="flip-left" data-aos-delay="50">
+                <i class="fa-solid fa-user-gear"></i>
+                <h3>Portfolio Website Creation</h3>
+                <p>Custom personal portfolio sites for developers, freelancers, or students to showcase their work.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+
+            <div class="service-box" data-aos="flip-left" data-aos-delay="50">
+                <i class="fa-solid fa-rocket"></i>
+                <h3>Landing Page Design</h3>
+                <p>I develop attractive landing pages optimized for conversions and marketing campaigns.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+
+            <div class="service-box" data-aos="flip-left" data-aos-delay="50">
+                <i class="fa-solid fa-object-group"></i>
+                <h3>UI/UX to Code</h3>
+                <p>I bring design files to life by converting UI/UX designs into fully functional web pages.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+
+            <div class="service-box" data-aos="flip-left" data-aos-delay="50">
+                <i class="fa-solid fa-bug"></i>
+                <h3>Code Debugging</h3>
+                <p>Fixing broken layouts, solving bugs, and making your site faster and smoother.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- testimonial section code -->
+
+    <section class="testimonial" id="testimonial">
+        <div class="testimonial-box">
+            <h2 class="heading">
+                Testimonials
+            </h2>
+
+            <div class="wrapper">
+                <div class="testimonial-item" data-aos="fade-up" data-aos-delay="50">
+                    <img src="./Assets/media/08.jpg" alt="testimonial img">
+                    <h2>Ali Raza</h2>
+
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"Abdullah delivered a fantastic website for our startup. His communication and technical skills
+                        were top-notch!"</p>
+                </div>
+
+                <div class="testimonial-item" data-aos="fade-up" data-aos-delay="50">
+                    <img src="./Assets/media/02.jpeg" alt="testimonial-img">
+                    <h2>Julia</h2>
+
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"He's a reliable developer who understands client needs and always delivers on time. Highly
+                        recommended!"</p>
+                </div>
+
+                <div class="testimonial-item" data-aos="fade-up" data-aos-delay="50">
+                    <img src="./Assets/media/03.jpeg" alt="testimonial-img">
+                    <h2>Aleksa</h2>
+
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"His frontend development skills are outstanding. The UI he built for my portfolio exceeded my
+                        expectations!"</p>
+                </div>
+
+                <div class="testimonial-item" data-aos="fade-up" data-aos-delay="50">
+                    <img src="./Assets/media/04.jpeg" alt="testimonial-img">
+                    <h2>Mehwish Aslam</h2>
+
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"Very cooperative and creative developer. I highly recommend him for anyone needing a modern,
+                        functional website."</p>
+                </div>
+
+                <div class="testimonial-item" data-aos="fade-up" data-aos-delay="50">
+                    <img src="./Assets/media/09.jpg" alt="testimonial-img">
+                    <h2>Bilal Tariq</h2>
+
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <p>"Abdullah not only built a fast and responsive landing page for my business, but also helped
+                        optimize it for mobile and SEO."</p>
+                </div>
+
+                <div class="testimonial-item" data-aos="fade-up" data-aos-delay="50">
+                    <img src="./Assets/media/1.jpeg" alt="testimonial-img">
+                    <h2>Zain Malik</h2>
+
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <p>"Working with Abdullah was smooth and professional. He kept communication clear and provided
+                        great suggestions during the design phase."</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- contact code section -->
+
+    <section class="contact" id="contact">
+        <h2 class="heading" data-aos="fade-up">Contact <span>Me</span></h2>
+
+        <div class="contact-content" >
+            <!-- Contact Info Cards -->
+            <div class="contact-info">
+                <div class="info-item" data-aos="zoom-in" data-aos-delay="50">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>abd2741257@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="info-item" data-aos="zoom-in" data-aos-delay="50">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+92 327 6964360</p>
+                    </div>
+                </div>
+
+                <div class="info-item" data-aos="zoom-in" data-aos-delay="50">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Bahawalpur, Pakistan</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <form action="#" class="contact-form" data-aos="fade-up" data-aos-delay="50">
+<div class="input-box">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="number" name="phone" placeholder="Your Phone Number" required>
+</div>
+
+                <input type="text" name="subject" placeholder="Subject" required>
+
+                <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+
+                <button type="submit" class="contact-btn"> Send Message</button>
+            </form>
+        </div>
+
+
+    </section>
+
+    <!-- footer section code -->
+    <footer class="footer">
+        <div class="social-media">
+            <a href="https://www.facebook.com/abd2741257/" target="_blank"><i class="fa-brands fa-square-facebook"></i></a>
+            <a href="https://github.com/AbdullahChudhry" target="_blank"><i class="fa-brands fa-github"></i></a>
+            <a href="#" target="_blank"><i class="fa-brands fa-square-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/abdullah-chaudhary-429bb4295/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+        <p class="copyright">
+            &copy; Abdullah - All Rights Reserved
+        </p>
+
+    </footer>
+
+
+    <!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            var typed = new Typed("#typing-text", {
+                strings: ["Web Developer","Frontend Developer",  "Responsive Web Designer"],
+                typeSpeed: 60,
+                backSpeed: 40,
+                loop: true
+            });
+        });
+    </script>
+
+</body>
+
+</html>
